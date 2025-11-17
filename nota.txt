@@ -1,0 +1,4 @@
+Ini fail baru untuk latihan GitHub.
+git add.
+git commit -m "Cipta fail nota.txt"
+git push
